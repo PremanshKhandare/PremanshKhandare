@@ -1,10 +1,9 @@
 ## 💫 About Me
 
-👋 Hi, I’m **Premansh**
+👋 Hi, I’m **Premansh Khandare**
 
-🎓 I’m an **Information Technology student** with a strong interest in **software development, data engineering, and machine learning**.  
+🎓 I’m an **Artificial Intelligence student** with a strong interest in **Artificial Intelligence, Machine Learning, Software Development, and Data Engineering**.  
 💡 I enjoy building real-world projects, understanding how systems work, and applying technology to solve practical problems.  
-🚀 Currently learning and experimenting with **deep learning, backend systems, and scalable applications**.
 
 ---
 
